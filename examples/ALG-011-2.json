@@ -1,0 +1,22 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-011"
+  ],
+  "input": {
+    "words": [
+      "a",
+      "a",
+      "an"
+    ],
+    "prefix": ""
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 1,
+  "tieRules": [
+    "只含 a–z。重复词只计一次，先取当前词尾，再按字母升序访问孩子。"
+  ]
+}

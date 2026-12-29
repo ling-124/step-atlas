@@ -1,0 +1,31 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-036"
+  ],
+  "input": {
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "epsilon": 0.5
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 0,
+  "tieRules": [
+    "只在最大距离严格超过 ε 时分裂。并列取最早下标，先递归左段再递归右段。两端重合时直接计算点距。"
+  ]
+}

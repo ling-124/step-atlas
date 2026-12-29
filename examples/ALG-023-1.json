@@ -1,0 +1,31 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-023"
+  ],
+  "input": {
+    "capacity": 5,
+    "items": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ]
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 0,
+  "tieRules": [
+    "从前往后考虑，取与不取同值时优先不取。物品按输入顺序从 0 编号。"
+  ]
+}

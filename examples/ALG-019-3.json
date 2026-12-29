@@ -1,0 +1,25 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-019"
+  ],
+  "input": {
+    "nodes": "ABCD",
+    "edges": [
+      "AB2",
+      "BC-3",
+      "CB1",
+      "CD5"
+    ],
+    "start": "A",
+    "goal": "D"
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "按 nodes 输入顺序依次允许中转点，距离相等时保留已有首跳。"
+  ]
+}

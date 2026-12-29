@@ -1,0 +1,17 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-041"
+  ],
+  "input": {
+    "count": 128
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 0,
+  "tieRules": [
+    "先抽 x 再抽 y，x²+y² ≤ 1 判为命中。指定 points 时依次使用固定点。"
+  ]
+}

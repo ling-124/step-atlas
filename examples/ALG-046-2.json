@@ -1,0 +1,30 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-046"
+  ],
+  "input": {
+    "points": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        4
+      ]
+    ]
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 1,
+  "tieRules": [
+    "以 y 为预测目标，包含截距。所有 x 相同则报告无法唯一拟合。"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-050"
+  ],
+  "input": {
+    "rewards": [
+      [
+        0,
+        2,
+        0
+      ]
+    ],
+    "start": [
+      0,
+      0
+    ],
+    "goal": [
+      1,
+      0
+    ],
+    "alpha": 0.5,
+    "gamma": 0.9,
+    "epsilon": 0,
+    "episodes": 1,
+    "limit": 1,
+    "initial": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        4
+      ]
+    ]
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 1,
+  "tieRules": [
+    "动作 0–3 为右、下、左、上。每步先取一次随机数判定是否探索，探索时再抽取一个合法动作。贪心同值按动作编号优先，终止后继价值视为 0。"
+  ]
+}

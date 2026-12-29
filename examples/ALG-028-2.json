@@ -1,0 +1,30 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-028"
+  ],
+  "input": {
+    "intervals": [
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ]
+    ]
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 1,
+  "tieRules": [
+    "结束时间升序，相同则保留原输入顺序。采用半开区间 [开始,结束)。"
+  ]
+}

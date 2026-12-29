@@ -1,0 +1,30 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-033"
+  ],
+  "input": {
+    "cols": 2,
+    "rows": 1,
+    "pins": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 1,
+  "tieRules": [
+    "四邻依次右、下、左、上。候选等权，最低熵并列与瓦片选择均用种子抽签。外边界开放。"
+  ]
+}

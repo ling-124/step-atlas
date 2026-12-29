@@ -1,0 +1,23 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-025"
+  ],
+  "input": {
+    "values": [
+      3,
+      1,
+      2,
+      4,
+      0
+    ]
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "下标从 0 起，前驱长度相同选较早的下标，总长度相同选较早的终点。"
+  ]
+}

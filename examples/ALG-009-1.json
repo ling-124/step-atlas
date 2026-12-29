@@ -1,0 +1,23 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-009"
+  ],
+  "input": {
+    "values": [
+      1,
+      2,
+      2,
+      5
+    ],
+    "target": 2
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 0,
+  "tieRules": [
+    "非降序数组，区间左闭右开。中点向下取整，遇相等键仍将右端收至中点。"
+  ]
+}

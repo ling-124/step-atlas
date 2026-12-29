@@ -1,0 +1,27 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-007"
+  ],
+  "input": {
+    "values": [
+      170,
+      45,
+      75,
+      90,
+      802,
+      24,
+      2,
+      66
+    ],
+    "base": 10
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 0,
+  "tieRules": [
+    "从最低位开始，依次入队。按桶号升序、桶内先进先出回收。0 按一位处理。"
+  ]
+}

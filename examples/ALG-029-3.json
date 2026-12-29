@@ -1,0 +1,23 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-029"
+  ],
+  "input": {
+    "freq": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "text": "DAB"
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "同权重先建者优先。先取出的子树为左孩子，边记 0。单字符使用 0，按一位计费。"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-040"
+  ],
+  "input": {
+    "positions": [
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "velocities": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "inertia": 0.6,
+    "c1": 1,
+    "c2": 1,
+    "rounds": 1,
+    "fixed": 0.5
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 1,
+  "tieRules": [
+    "同轮共用更新前的全局最佳。相同成绩保留旧个体记录，全局平局取最小下标。依粒子次序生成 r₁ 的 x、y，再生成 r₂ 的 x、y。"
+  ]
+}

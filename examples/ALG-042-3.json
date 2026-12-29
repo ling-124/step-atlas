@@ -1,0 +1,24 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-042"
+  ],
+  "input": {
+    "objective": "square",
+    "x": 0,
+    "limit": 8,
+    "rate": 1,
+    "temperature": 2,
+    "cooling": 0.88,
+    "radius": 3.5,
+    "probe": null
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "沿负梯度更新，固定学习率，越界投影到最近端点。梯度绝对值不超过 10⁻⁵ 时停止。"
+  ]
+}

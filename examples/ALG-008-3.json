@@ -1,0 +1,22 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-008"
+  ],
+  "input": {
+    "values": [
+      7,
+      4,
+      7
+    ],
+    "target": 8
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "从下标 0 向右扫描，首次相等立即返回。全部不等返回 −1。"
+  ]
+}

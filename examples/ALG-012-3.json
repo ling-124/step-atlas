@@ -1,0 +1,45 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-012"
+  ],
+  "input": {
+    "parent": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "ops": [
+      [
+        "union",
+        0,
+        1
+      ],
+      [
+        "union",
+        2,
+        3
+      ],
+      [
+        "union",
+        0,
+        2
+      ],
+      [
+        "union",
+        3,
+        1
+      ]
+    ]
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "find 完整压缩路径。union 把小集合挂到大集合，等大保留编号较小的根。重复合并保持集合数。"
+  ]
+}

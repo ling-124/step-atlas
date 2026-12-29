@@ -1,0 +1,24 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-038"
+  ],
+  "input": {
+    "objective": "double",
+    "x": -2,
+    "limit": 24,
+    "rate": 0.18,
+    "temperature": 2,
+    "cooling": 0.88,
+    "radius": 3.5,
+    "probe": null
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 0,
+  "tieRules": [
+    "Δ ≤ 0 时必接收，否则 u < exp(−Δ/T) 才接收。相同函数值保留更早的最佳点。"
+  ]
+}

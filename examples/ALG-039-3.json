@@ -1,0 +1,30 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-039"
+  ],
+  "input": {
+    "lengths": [
+      2,
+      4
+    ],
+    "pheromone": [
+      1,
+      3
+    ],
+    "alpha": 2,
+    "beta": 0,
+    "evaporation": 0.2,
+    "deposit": 1,
+    "ants": 5,
+    "rounds": 8
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "同一轮共用更新前的概率。u < P(A) 走 A，否则走 B。先蒸发，再统一沉积。"
+  ]
+}

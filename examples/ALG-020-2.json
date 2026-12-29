@@ -1,0 +1,24 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-020"
+  ],
+  "input": {
+    "nodes": "ABCDE",
+    "edges": [
+      "AB1",
+      "AC4",
+      "BC2",
+      "DE-2"
+    ],
+    "start": "A"
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 1,
+  "tieRules": [
+    "从 start 出发，同权边按原输入顺序。断开后从剩余顶点中字母最小者继续。"
+  ]
+}

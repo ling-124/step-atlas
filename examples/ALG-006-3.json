@@ -1,0 +1,21 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-006"
+  ],
+  "input": {
+    "values": [
+      2,
+      2,
+      1
+    ]
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "左右相等选左孩子，父子相等不交换。只计键值比较和不同位置的交换。"
+  ]
+}

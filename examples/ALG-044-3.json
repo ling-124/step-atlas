@@ -1,0 +1,28 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-044"
+  ],
+  "input": {
+    "points": [
+      0,
+      1,
+      5,
+      6,
+      12
+    ],
+    "centers": [
+      0,
+      5
+    ],
+    "limit": 12
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "等距取下标最小的中心，空簇保留原位。初始中心按 A、B、C、D 编号。"
+  ]
+}

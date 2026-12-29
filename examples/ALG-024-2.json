@@ -1,0 +1,20 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-024"
+  ],
+  "input": {
+    "coins": [
+      2
+    ],
+    "amount": 3
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 1,
+  "tieRules": [
+    "每种硬币数量不限。按输入顺序试最后一枚，同值时保留先遇到的面额。"
+  ]
+}

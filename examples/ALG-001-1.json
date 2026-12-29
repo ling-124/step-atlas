@@ -1,0 +1,23 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-001"
+  ],
+  "input": {
+    "values": [
+      5,
+      1,
+      4,
+      2,
+      8
+    ]
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 0,
+  "tieRules": [
+    "从左到右扫相邻键，严格大于才交换。一轮无交换就停止。"
+  ]
+}

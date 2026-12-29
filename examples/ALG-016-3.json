@@ -1,0 +1,26 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-016"
+  ],
+  "input": {
+    "nodes": "ABCD",
+    "edges": [
+      "AB4",
+      "AC1",
+      "CB2",
+      "BD1",
+      "CD5"
+    ],
+    "start": "A",
+    "goal": "D"
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "右、下、左、上；图按给定边序。同优先级先入先出，等值不改前驱。"
+  ]
+}

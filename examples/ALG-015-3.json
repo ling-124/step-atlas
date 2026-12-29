@@ -1,0 +1,24 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-015"
+  ],
+  "input": {
+    "nodes": "ABCD",
+    "edges": [
+      "AC",
+      "AB",
+      "BD",
+      "CD"
+    ],
+    "start": "A"
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "从 start 单源搜索，出邻点按英文字母升序。进入时标记，完成时出栈。"
+  ]
+}

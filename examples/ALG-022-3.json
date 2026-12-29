@@ -1,0 +1,23 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-022"
+  ],
+  "input": {
+    "nodes": "ABCD",
+    "edges": [
+      "AC",
+      "BC",
+      "CD",
+      "DA"
+    ]
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "每次从全部当前零入度点中取字母最小者，出边按输入顺序移除。"
+  ]
+}

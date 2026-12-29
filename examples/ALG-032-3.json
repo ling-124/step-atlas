@@ -1,0 +1,18 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-032"
+  ],
+  "input": {
+    "rows": 5,
+    "cols": 7
+  },
+  "seed": 314,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "从左上角开始，邻居按右、下、左、上排列。用下一次均匀随机数选择未访问邻格。"
+  ]
+}

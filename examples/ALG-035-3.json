@@ -1,0 +1,24 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-035"
+  ],
+  "input": {
+    "start": [
+      2,
+      4
+    ],
+    "end": [
+      -1,
+      -2
+    ]
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "先画当前格，含两端。用旧误差的两倍独立判断 x 和 y，半格平局向终点推进。"
+  ]
+}

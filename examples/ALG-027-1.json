@@ -1,0 +1,18 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-027"
+  ],
+  "input": {
+    "source": "kitten",
+    "target": "sitting"
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 0,
+  "tieRules": [
+    "优先保留或替换，其次删除，再次插入。每次编辑都按当前字符串从 0 编号。"
+  ]
+}

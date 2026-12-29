@@ -1,0 +1,22 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-004"
+  ],
+  "input": {
+    "values": [
+      2,
+      3,
+      1,
+      2
+    ]
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "按中点向下取整切分，左段先递归。合并时相等键优先取左，只统计两个有效键之间的比较。"
+  ]
+}

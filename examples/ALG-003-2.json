@@ -1,0 +1,23 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-003"
+  ],
+  "input": {
+    "values": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 1,
+  "tieRules": [
+    "只右移严格大于手牌的键，遇到相等键就把手牌插在它右侧。"
+  ]
+}

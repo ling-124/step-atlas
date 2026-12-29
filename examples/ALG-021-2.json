@@ -1,0 +1,24 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-021"
+  ],
+  "input": {
+    "nodes": "ABCDE",
+    "edges": [
+      "AB1",
+      "AC4",
+      "BC2",
+      "DE-2"
+    ],
+    "start": "A"
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 1,
+  "tieRules": [
+    "按权重升序，同权按输入顺序。无须起点，start 只供并排的 Prim 使用。"
+  ]
+}

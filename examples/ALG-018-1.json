@@ -1,0 +1,24 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-018"
+  ],
+  "input": {
+    "nodes": "ABC",
+    "edges": [
+      "AB4",
+      "AC5",
+      "BC-2"
+    ],
+    "start": "A",
+    "goal": "C"
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 0,
+  "tieRules": [
+    "按给定边序原地松弛。严格改进才替换前驱。无更新时提前停止。"
+  ]
+}

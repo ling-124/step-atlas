@@ -1,0 +1,23 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-005"
+  ],
+  "input": {
+    "values": [
+      4,
+      2,
+      4,
+      1,
+      3
+    ]
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 0,
+  "tieRules": [
+    "Lomuto 尾枢轴。相等键放左边，先递归左侧，后递归右侧。只计下标不同的交换。"
+  ]
+}

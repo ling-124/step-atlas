@@ -1,0 +1,25 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-037"
+  ],
+  "input": {
+    "population": [
+      "11111110",
+      "11111110",
+      "11111110",
+      "11111110"
+    ],
+    "elite": 0,
+    "mutation": 1,
+    "generations": 1
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "有放回二选一，平分选较小下标。单点交叉，随后从左到右逐位独立变异。精英副本不变异。"
+  ]
+}

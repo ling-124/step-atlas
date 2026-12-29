@@ -1,0 +1,32 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-045"
+  ],
+  "input": {
+    "train": [
+      [
+        0,
+        "A"
+      ],
+      [
+        2,
+        "A"
+      ],
+      [
+        5,
+        "B"
+      ]
+    ],
+    "query": 4,
+    "k": 3
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "按一维绝对距离升序，同距离取训练下标小者。每个邻居 1 票，票数相同按 A、B、C 排序。"
+  ]
+}

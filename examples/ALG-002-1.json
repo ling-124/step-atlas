@@ -1,0 +1,21 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-002"
+  ],
+  "input": {
+    "values": [
+      3,
+      1,
+      2
+    ]
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 0,
+  "tieRules": [
+    "只在遇到严格更小的键时替换候选。最小键已在目标处则跳过交换。"
+  ]
+}

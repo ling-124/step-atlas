@@ -1,0 +1,18 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-026"
+  ],
+  "input": {
+    "a": "ABCDE",
+    "b": "ACE"
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "A 作行、B 作列。匹配时先取左上角，不匹配且同长时先上后左。相同字符串只显示一条代表路径。"
+  ]
+}

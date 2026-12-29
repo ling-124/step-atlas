@@ -1,0 +1,19 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-043"
+  ],
+  "input": {
+    "x": -1,
+    "tolerance": 1e-8,
+    "limit": 15
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 2,
+  "tieRules": [
+    "以当前切线与横轴的交点作为下一初值。先检查残差，再检查步数、导数和数值范围。"
+  ]
+}

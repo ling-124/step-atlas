@@ -1,0 +1,22 @@
+{
+  "schema": "step-atlas",
+  "version": "1.0.0",
+  "ids": [
+    "ALG-013"
+  ],
+  "input": {
+    "values": [
+      4,
+      -1,
+      4
+    ],
+    "k": 1
+  },
+  "seed": 42,
+  "position": 0,
+  "mode": "logic",
+  "sample": 1,
+  "tieRules": [
+    "先移除过期队首，再删除严格较小的队尾。相等键都保留，最早下标优先。"
+  ]
+}
